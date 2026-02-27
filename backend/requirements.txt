@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+requests
+pytesseract
+numpy
+groq
+python-dotenv
+pydantic
